@@ -1,0 +1,11 @@
+employee_id,name,age,department,salary,city,performance_score
+E001,Ana Morales,28,IT,1200,San José,88
+E002,Luis Vega,32,Marketing,950,Heredia,76
+E003,María Soto,24,IT,1100,Alajuela,91
+E004,Carlos Ruiz,45,HR,1300,San José,83
+E005,Sofía Rojas,30,Finance,1250,Cartago,72
+E006,Diego Pérez,27,IT,1150,Heredia,89
+E007,Valeria López,34,Marketing,980,San José,93
+E008,Andrés Castillo,29,Finance,1180,Cartago,85
+E009,Elena Jiménez,31,HR,1260,San José,77
+E010,José Díaz,26,IT,1050,Alajuela,95

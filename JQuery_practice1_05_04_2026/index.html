@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Practice</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <h1 id="dinosaur">...</h1>
+    <h2 id="person">Hi little one</h2>
+    <h3 id="info"></h3>
+    <button id="boton">Click me</button>
+    <button id="ocultar">You should hide, here comes the dinosaur!!! (Press me to hide)</button>
+    <input type="text" id="inputUser" placeholder="Habla con el dinosaurio..." />
+    <button id="enviar">Enviar</button>
+    <script>
+        
+         $("#ocultar").hide()
+
+        
+        $("#person").click(function(){
+
+            $("#person").text("If i tell you my name would you come out?")
+            $("#dinosaur").text("Soft growl")
+
+            setTimeout(function(){
+
+                $.ajax({
+                url: "https://jsonplaceholder.typicode.com/users/1",
+                method: "GET",
+                success: function(data){
+                $("#person").text("My name is " + data.name)
+                $("#dinosaur").text("~Feels annoyed")
+                }
+
+                
+               
+            })
+                
+            },3000)
+
+            
+
+        })
+
+
+         $("#dinosaur").click(function(){
+
+            $("#person").text("Can you hear me?")
+             $("#dinosaur").text("Steps...")
+
+            setTimeout(function(){
+
+              $("#dinosaur").text("Raaaawr!").css("color","blue") 
+              $("#ocultar").toggle()
+            }, 2000)
+
+              $("#boton").toggle()
+            
+    
+         })
+
+        $("#boton").click(function(){
+
+            $.ajax({
+                url: "https://jsonplaceholder.typicode.com/posts/1",
+                method: "GET",
+                success: function(data){
+                    $("#dinosaur").text(data.title);
+                }
+            })
+
+            
+            $("#person").text("!!!!!")
+            $("#boton").toggle()
+            $("#ocultar").toggle()
+
+        })
+
+        $("#ocultar").click(function(){
+            $("#dinosaur").text("i mean, rawr")
+            $("#person").toggle()
+            $("#ocultar").toggle()
+
+        })
+
+        
+        $("#enviar").click(function(){
+
+            let mensaje = $("#inputUser").val();
+
+            $("#person").text("Tú: " + mensaje);
+            $("#dinosaur").text("Pensando...");
+
+            setTimeout(function(){
+
+                $.ajax({
+                    url: "https://jsonplaceholder.typicode.com/posts/1",
+                    method: "GET",
+                    success: function(data){
+                        $("#dinosaur").text("Dinosaurio: " + data.title);
+                    }
+                });
+
+            }, 2000);
+
+            $("#inputUser").val("");
+
+        });
+    </script>
+
+</body>
+</html>

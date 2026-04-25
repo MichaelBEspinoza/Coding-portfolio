@@ -1,0 +1,11 @@
+fecha,producto,categoria,precio,cantidad,tienda
+2025-01-10,Laptop,Electrónica,850,3,Sucursal Norte
+2025-01-10,Mouse,Accesorios,15,10,Sucursal Norte
+2025-01-11,Laptop,Electrónica,850,2,Sucursal Este
+2025-01-11,Teclado,Accesorios,30,5,Sucursal Este
+2025-01-12,Monitor,Electrónica,250,4,Sucursal Norte
+2025-01-12,Mouse,Accesorios,15,8,Sucursal Oeste
+2025-01-13,Impresora,Oficina,120,3,Sucursal Oeste
+2025-01-13,Monitor,Electrónica,250,2,Sucursal Sur
+2025-01-14,Teclado,Accesorios,30,7,Sucursal Sur
+2025-01-14,Laptop,Electrónica,850,1,Sucursal Norte

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AJAX Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <h1 id="resultado">Presiona el boton</h1>
+    <button id="cargar">Cargar usuario</button>
+
+    <script>
+
+        $("#cargar").click(function(){
+
+            $("#resultado").text("Cargando...");
+
+            $.ajax({
+                url: "https://jsonplaceholder.typicode.com/users/1",
+                method: "GET",
+
+                success: function(data){
+                    $("#resultado").text("Email: " + data.email);
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

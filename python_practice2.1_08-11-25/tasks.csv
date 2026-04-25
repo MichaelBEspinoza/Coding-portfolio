@@ -1,0 +1,11 @@
+task_id,project_id,task_name,hours_spent,employee_id
+T001,P001,Frontend Design,25,E001
+T002,P001,Backend Setup,30,E003
+T003,P002,Ad Copywriting,15,E002
+T004,P002,Social Media Ads,18,E007
+T005,P005,UI Design,40,E006
+T006,P007,Financial Review,22,E008
+T007,P007,Report Writing,12,E005
+T008,P009,Server Setup,28,E010
+T009,P010,Security Testing,26,E001
+T010,P004,Interview Process,10,E004

@@ -1,0 +1,11 @@
+project_id,project_name,department,budget,duration_weeks,status,budget_per_week
+P001,Website Redesign,It,4500,5,Completed,900.0
+P002,Ad Campaign 2025,Marketing,3200,4,Completed,800.0
+P003,Internal Audit,Finance,2800,3,Ongoing,933.3333333333334
+P004,Hiring Drive,Hr,2000,2,Completed,1000.0
+P005,App Development,It,5200,8,Ongoing,650.0
+P006,Brand Strategy,Marketing,3500,6,Ongoing,583.3333333333334
+P007,Budget Planning,Finance,3100,4,Completed,775.0
+P008,Policy Update,Hr,1500,3,Completed,500.0
+P009,Server Migration,It,4900,7,Ongoing,700.0
+P010,Data Security,It,5100,6,Completed,850.0

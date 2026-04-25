@@ -1,0 +1,25 @@
+sale_id,date,customer_id,product,category,price,quantity,region
+S001,2025-02-01,C001,Laptop,Electrónica,900,1,Norte
+S002,2025-02-01,C002,Mouse,Accesorios,18,5,Sur
+S003,2025-02-02,C003,Monitor,Electrónica,280,2,Este
+S004,2025-02-02,C004,Teclado,Accesorios,35,3,Oeste
+S005,2025-02-03,C005,Impresora,Oficina,130,1,Norte
+S006,2025-02-03,C006,Headset,Accesorios,50,2,Este
+S007,2025-02-04,C007,Laptop,Electrónica,900,1,Sur
+S008,2025-02-04,C008,Mouse,Accesorios,18,6,Oeste
+S009,2025-02-05,C009,Monitor,Electrónica,280,1,Norte
+S010,2025-02-05,C010,Webcam,Accesorios,40,2,Sur
+S011,2025-02-06,C001,Tablet,Electrónica,300,2,Norte
+S012,2025-02-06,C002,Resma papel,Oficina,8,10,Sur
+S013,2025-02-07,C003,Mouse,Accesorios,18,4,Este
+S014,2025-02-07,C004,Silla oficina,Oficina,160,1,Oeste
+S015,2025-02-08,C005,Laptop,Electrónica,880,1,Norte
+S016,2025-02-08,C006,Teclado,Accesorios,35,2,Este
+S017,2025-02-09,C007,Monitor,Electrónica,270,2,Sur
+S018,2025-02-09,C008,Impresora,Oficina,120,1,Oeste
+S019,2025-02-10,C009,Mouse,Accesorios,18,3,Norte
+S020,2025-02-10,C010,Headset,Accesorios,48,1,Sur
+S021,2025-02-10,C004,Laptop,Electrónica,920,1,Oeste
+S022,2025-02-03,C002,Mouse,Accesorios,18,2,Sur
+S023,2025-02-05,C006,Monitor,Electrónica,275,1,Este
+S024,2025-02-06,C010,Almohadilla mouse,Accesorios,7,2,Sur

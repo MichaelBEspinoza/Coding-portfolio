@@ -1,0 +1,11 @@
+customer_id,name,age,region,loyalty_points
+C001,Ana Morales,28,Norte,1200
+C002,Luis Vega,35,Sur,800
+C003,María Soto,22,Este,450
+C004,Carlos Ruiz,41,Oeste,2200
+C005,Sofía Rojas,30,Norte,1500
+C006,Diego Pérez,27,Este,NaN
+C007,Valeria López,33,Sur,980
+C008,Andrés Castillo,45,Oeste,1900
+C009,Elena Jiménez,29,Norte,760
+C010,José Díaz,38,Sur,1350

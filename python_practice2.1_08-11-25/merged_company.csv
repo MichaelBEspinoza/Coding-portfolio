@@ -1,0 +1,29 @@
+employee_id,name,age,department,salary,city,performance_score,performace_label,project_id,project_name,budget,duration_weeks,status,budget_per_week
+E001,Ana Morales,28,It,1200,San José,88,High,P001,Website Redesign,4500,5,Completed,900.0
+E001,Ana Morales,28,It,1200,San José,88,High,P005,App Development,5200,8,Ongoing,650.0
+E001,Ana Morales,28,It,1200,San José,88,High,P009,Server Migration,4900,7,Ongoing,700.0
+E001,Ana Morales,28,It,1200,San José,88,High,P010,Data Security,5100,6,Completed,850.0
+E002,Luis Vega,32,Marketing,950,Heredia,76,Medium,P002,Ad Campaign 2025,3200,4,Completed,800.0
+E002,Luis Vega,32,Marketing,950,Heredia,76,Medium,P006,Brand Strategy,3500,6,Ongoing,583.3333333333334
+E003,María Soto,24,It,1100,Alajuela,91,High,P001,Website Redesign,4500,5,Completed,900.0
+E003,María Soto,24,It,1100,Alajuela,91,High,P005,App Development,5200,8,Ongoing,650.0
+E003,María Soto,24,It,1100,Alajuela,91,High,P009,Server Migration,4900,7,Ongoing,700.0
+E003,María Soto,24,It,1100,Alajuela,91,High,P010,Data Security,5100,6,Completed,850.0
+E004,Carlos Ruiz,45,Hr,1300,San José,83,Medium,P004,Hiring Drive,2000,2,Completed,1000.0
+E004,Carlos Ruiz,45,Hr,1300,San José,83,Medium,P008,Policy Update,1500,3,Completed,500.0
+E005,Sofía Rojas,30,Finance,1250,Cartago,72,Low,P003,Internal Audit,2800,3,Ongoing,933.3333333333334
+E005,Sofía Rojas,30,Finance,1250,Cartago,72,Low,P007,Budget Planning,3100,4,Completed,775.0
+E006,Diego Pérez,27,It,1150,Heredia,89,High,P001,Website Redesign,4500,5,Completed,900.0
+E006,Diego Pérez,27,It,1150,Heredia,89,High,P005,App Development,5200,8,Ongoing,650.0
+E006,Diego Pérez,27,It,1150,Heredia,89,High,P009,Server Migration,4900,7,Ongoing,700.0
+E006,Diego Pérez,27,It,1150,Heredia,89,High,P010,Data Security,5100,6,Completed,850.0
+E007,Valeria López,34,Marketing,980,San José,93,High,P002,Ad Campaign 2025,3200,4,Completed,800.0
+E007,Valeria López,34,Marketing,980,San José,93,High,P006,Brand Strategy,3500,6,Ongoing,583.3333333333334
+E008,Andrés Castillo,29,Finance,1180,Cartago,85,Medium,P003,Internal Audit,2800,3,Ongoing,933.3333333333334
+E008,Andrés Castillo,29,Finance,1180,Cartago,85,Medium,P007,Budget Planning,3100,4,Completed,775.0
+E009,Elena Jiménez,31,Hr,1260,San José,77,Medium,P004,Hiring Drive,2000,2,Completed,1000.0
+E009,Elena Jiménez,31,Hr,1260,San José,77,Medium,P008,Policy Update,1500,3,Completed,500.0
+E010,José Díaz,26,It,1050,Alajuela,95,High,P001,Website Redesign,4500,5,Completed,900.0
+E010,José Díaz,26,It,1050,Alajuela,95,High,P005,App Development,5200,8,Ongoing,650.0
+E010,José Díaz,26,It,1050,Alajuela,95,High,P009,Server Migration,4900,7,Ongoing,700.0
+E010,José Díaz,26,It,1050,Alajuela,95,High,P010,Data Security,5100,6,Completed,850.0
